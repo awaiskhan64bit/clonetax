@@ -1,0 +1,7 @@
+# Add to robots.txt so search engines skip decoys
+Disallow: /signal-1
+Disallow: /atlas-2
+Disallow: /saffron-3
+Disallow: /orbit-4
+Disallow: /signal-5
+Disallow: /tundra-6

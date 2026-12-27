@@ -1,0 +1,29 @@
+{
+  "canary": "clonetax-canary-26a6a22bc2da",
+  "flags": [
+    {
+      "flag": "signal_approval_flow_enabled",
+      "default": false
+    },
+    {
+      "flag": "atlas_usage_reports_enabled",
+      "default": false
+    },
+    {
+      "flag": "saffron_usage_reports_enabled",
+      "default": false
+    },
+    {
+      "flag": "orbit_audit_trail_enabled",
+      "default": false
+    },
+    {
+      "flag": "signal_webhooks_enabled",
+      "default": false
+    },
+    {
+      "flag": "tundra_templates_enabled",
+      "default": false
+    }
+  ]
+}

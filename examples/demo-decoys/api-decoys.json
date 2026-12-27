@@ -1,0 +1,41 @@
+{
+  "canary": "clonetax-canary-26a6a22bc2da",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/signal/v3/approval-flow",
+      "returns": "dummy data only",
+      "auth": "none, decoy"
+    },
+    {
+      "method": "GET",
+      "path": "/api/atlas/v7/usage-reports",
+      "returns": "dummy data only",
+      "auth": "none, decoy"
+    },
+    {
+      "method": "GET",
+      "path": "/api/saffron/v8/usage-reports",
+      "returns": "dummy data only",
+      "auth": "none, decoy"
+    },
+    {
+      "method": "POST",
+      "path": "/api/orbit/v3/audit-trail",
+      "returns": "dummy data only",
+      "auth": "none, decoy"
+    },
+    {
+      "method": "GET",
+      "path": "/api/signal/v8/webhooks",
+      "returns": "dummy data only",
+      "auth": "none, decoy"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tundra/v8/templates",
+      "returns": "dummy data only",
+      "auth": "none, decoy"
+    }
+  ]
+}

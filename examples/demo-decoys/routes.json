@@ -1,0 +1,41 @@
+{
+  "canary": "clonetax-canary-26a6a22bc2da",
+  "routes": [
+    {
+      "path": "/signal-1",
+      "title": "Approval Flow overview",
+      "index": false,
+      "linked_from_ui": false
+    },
+    {
+      "path": "/atlas-2",
+      "title": "Usage Reports overview",
+      "index": false,
+      "linked_from_ui": false
+    },
+    {
+      "path": "/saffron-3",
+      "title": "Usage Reports overview",
+      "index": false,
+      "linked_from_ui": false
+    },
+    {
+      "path": "/orbit-4",
+      "title": "Audit Trail overview",
+      "index": false,
+      "linked_from_ui": false
+    },
+    {
+      "path": "/signal-5",
+      "title": "Webhooks overview",
+      "index": false,
+      "linked_from_ui": false
+    },
+    {
+      "path": "/tundra-6",
+      "title": "Templates overview",
+      "index": false,
+      "linked_from_ui": false
+    }
+  ]
+}
